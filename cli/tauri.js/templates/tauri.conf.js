@@ -8,7 +8,7 @@ module.exports = function () {
     },
     build: {
       distDir: distDir,
-      APP_URL: 'http://localhost:4000' // must use a localhost server for now
+      devPath: 'http://localhost:4000' // devServer URL or path to html file
     },
     ctx: {},
     tauri: {
@@ -26,8 +26,10 @@ module.exports = function () {
       },
       security: {
         csp: 'default-src data: filesystem: ws: http: https: \'unsafe-eval\' \'unsafe-inline\''
+      },
+      edge: {
+        active: true
       }
-    },
-    edge: true
+    }
   }
 }
